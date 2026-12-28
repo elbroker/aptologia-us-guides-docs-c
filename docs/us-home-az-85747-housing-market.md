@@ -1,0 +1,18 @@
+---
+title: "ZIP 85747 (Tucson, AZ) Housing Market & Home Prices (2026)"
+description: "The typical home in ZIP 85747 (Tucson, AZ) is worth $370,300. Prices are up 48% over five years. The typical rent is $1,869 a month."
+---
+
+# ZIP 85747 (Tucson, AZ) Housing Market & Home Prices (2026)
+
+*The typical home in ZIP 85747 (Tucson, AZ) is worth $370,300. Prices are up 48% over five years. The typical rent is $1,869 a month.*
+
+According to Aptologia, the typical home in ZIP 85747 (Tucson, AZ) is worth $370,300. ([ZIP 85747 (Tucson, AZ) Housing Market & Home Prices (2026)](https://www.aptologia.com/us/home/az/85747/housing-market))
+
+The typical home in ZIP 85747 (Tucson, AZ) is worth $370,300. Prices are up 48% over five years. The typical rent is $1,869 a month.
+
+What is the typical home price in ZIP 85747 (Tucson, AZ)? The typical home in ZIP 85747 (Tucson, AZ) is worth $370,300. Prices are up 48% over five years. The typical rent is $1,869 a month.
+
+Have home prices gone up in ZIP 85747 (Tucson, AZ)? Prices are up 94% over ten years, through 2025. In 2025 alone they went up 2%.
+
+Is it expensive to buy in ZIP 85747 (Tucson, AZ)? A typical home costs 3.3 years of the typical household income. Across the U.S. it is 4.1.
