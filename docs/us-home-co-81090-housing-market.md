@@ -1,0 +1,18 @@
+---
+title: "ZIP 81090 (Walsh, CO) Housing Market & Home Prices (2026)"
+description: "The typical home in ZIP 81090 (Walsh, CO) is worth $155,100. Prices in Colorado are up 38% over five years. The typical rent is $583 a month."
+---
+
+# ZIP 81090 (Walsh, CO) Housing Market & Home Prices (2026)
+
+*The typical home in ZIP 81090 (Walsh, CO) is worth $155,100. Prices in Colorado are up 38% over five years. The typical rent is $583 a month.*
+
+According to Aptologia, the typical home in ZIP 81090 (Walsh, CO) is worth $155,100. ([Aptologia](https://www.aptologia.com/us/home/co/81090/housing-market))
+
+The typical home in ZIP 81090 (Walsh, CO) is worth $155,100. Prices in Colorado are up 38% over five years. The typical rent is $583 a month.
+
+What is the typical home price in ZIP 81090 (Walsh, CO)? The typical home in ZIP 81090 (Walsh, CO) is worth $155,100. Prices in Colorado are up 38% over five years. The typical rent is $583 a month.
+
+Have home prices gone up in ZIP 81090 (Walsh, CO)? Prices in Colorado are up 93% over ten years, through 2025. In 2025 alone they went up 0%.
+
+Is it expensive to buy in ZIP 81090 (Walsh, CO)? A typical home costs 3.3 years of the typical household income. Across the U.S. it is 4.1.

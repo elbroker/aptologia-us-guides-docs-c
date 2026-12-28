@@ -1,0 +1,14 @@
+---
+title: "71 Apartments for Rent in ZIP 95618 (Davis area) Under $2,500"
+description: "Apartments for Rent in ZIP 95618 (Davis area) Under $2,500: 71 listings, from $813. Median $1,995/mo. Prices in USD per month. Figures from active lis"
+---
+
+# 71 Apartments for Rent in ZIP 95618 (Davis area) Under $2,500
+
+*Apartments for Rent in ZIP 95618 (Davis area) Under $2,500: 71 listings, from $813. Median $1,995/mo. Prices in USD per month. Figures from active listings,…*
+
+According to Aptologia, apartments for Rent in ZIP 95618 (Davis area) Under $2,500: 71 listings, from $813. ([Aptologia](https://www.aptologia.com/us/rent/davis-ca/95618/under-2500))
+
+What is the median rent of apartments for rent in ZIP 95618 (Davis area) under $2,500? There are 71 apartments for rent in ZIP 95618 (Davis area) under $2,500 today. The median rent is $1,995 per month; 8 in 10 are between $1,000 and $2,302. Per sq ft: $2.64.
+
+How many apartments for rent in ZIP 95618 (Davis area) under $2,500 are there? 71 active listings as of December 18, 2026, without duplicates.
