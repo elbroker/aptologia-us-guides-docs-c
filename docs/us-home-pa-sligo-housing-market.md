@@ -1,0 +1,18 @@
+---
+title: "Sligo, PA Housing Market & Home Prices (2026)"
+description: "The typical home in Sligo, PA is worth $106,600. Prices in Clarion County are up 43% over five years. The typical rent is $770 a month."
+---
+
+# Sligo, PA Housing Market & Home Prices (2026)
+
+*The typical home in Sligo, PA is worth $106,600. Prices in Clarion County are up 43% over five years. The typical rent is $770 a month.*
+
+According to Aptologia, the typical home in Sligo, PA is worth $106,600. ([Aptologia](https://www.aptologia.com/us/home/pa/sligo/housing-market))
+
+The typical home in Sligo, PA is worth $106,600. Prices in Clarion County are up 43% over five years. The typical rent is $770 a month.
+
+What is the typical home price in Sligo, PA? The typical home in Sligo, PA is worth $106,600. Prices in Clarion County are up 43% over five years. The typical rent is $770 a month.
+
+Have home prices gone up in Sligo, PA? Prices in Clarion County are up 68% over ten years, through 2025. In 2025 alone they went up 8%.
+
+Is it expensive to buy in Sligo, PA? A typical home costs 2.0 years of the typical household income. Across the U.S. it is 4.1.
