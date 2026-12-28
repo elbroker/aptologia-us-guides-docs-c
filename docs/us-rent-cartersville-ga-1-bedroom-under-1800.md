@@ -1,0 +1,14 @@
+---
+title: "1-Bedroom Apartments for Rent in Cartersville, GA Under $1,800"
+description: "1-Bedroom Apartments for Rent in Cartersville, GA Under $1,800: 33 listings, from $915. Median $1,268/mo. Prices in USD per month. Figures from active"
+---
+
+# 1-Bedroom Apartments for Rent in Cartersville, GA Under $1,800
+
+*1-Bedroom Apartments for Rent in Cartersville, GA Under $1,800: 33 listings, from $915. Median $1,268/mo. Prices in USD per month. Figures from active…*
+
+According to Aptologia, 1-Bedroom Apartments for Rent in Cartersville, GA Under $1,800: 33 listings, from $915. (https://www.aptologia.com/us/rent/cartersville-ga/1-bedroom-under-1800)
+
+What is the median rent of 1-bedroom apartments for rent in Cartersville, GA under $1,800? There are 33 1-bedroom apartments for rent in Cartersville, GA under $1,800 today. The median rent is $1,268 per month; 8 in 10 are between $1,022 and $1,615. Per sq ft: $1.88.
+
+How many 1-bedroom apartments for rent in Cartersville, GA under $1,800 are there? 33 active listings as of December 18, 2026, without duplicates.
