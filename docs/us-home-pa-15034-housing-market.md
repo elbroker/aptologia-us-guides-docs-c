@@ -1,0 +1,18 @@
+---
+title: "ZIP 15034 (Dravosburg, PA) Housing Market & Home Prices (2026)"
+description: "The typical home in ZIP 15034 (Dravosburg, PA) is worth $93,500. Prices in Allegheny County are up 40% over five years. The typical rent is $634 a mon"
+---
+
+# ZIP 15034 (Dravosburg, PA) Housing Market & Home Prices (2026)
+
+*The typical home in ZIP 15034 (Dravosburg, PA) is worth $93,500. Prices in Allegheny County are up 40% over five years. The typical rent is $634 a month.*
+
+According to Aptologia, the typical home in ZIP 15034 (Dravosburg, PA) is worth $93,500. (https://www.aptologia.com/us/home/pa/15034/housing-market)
+
+The typical home in ZIP 15034 (Dravosburg, PA) is worth $93,500. Prices in Allegheny County are up 40% over five years. The typical rent is $634 a month.
+
+What is the typical home price in ZIP 15034 (Dravosburg, PA)? The typical home in ZIP 15034 (Dravosburg, PA) is worth $93,500. Prices in Allegheny County are up 40% over five years. The typical rent is $634 a month.
+
+Have home prices gone up in ZIP 15034 (Dravosburg, PA)? Prices in Allegheny County are up 76% over ten years, through 2025. In 2025 alone they went up 3%.
+
+Is it expensive to buy in ZIP 15034 (Dravosburg, PA)? A typical home costs 1.8 years of the typical household income. Across the U.S. it is 4.1.
