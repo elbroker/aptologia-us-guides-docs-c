@@ -1,0 +1,14 @@
+---
+title: "Section 8 Apartments for Rent in ZIP 90044 (Los Angeles area)"
+description: "Section 8 Apartments for Rent in ZIP 90044 (Los Angeles area): 258 listings, from $1,595. Median $2,150/mo. Prices in USD per month. Figures from acti"
+---
+
+# Section 8 Apartments for Rent in ZIP 90044 (Los Angeles area)
+
+*Section 8 Apartments for Rent in ZIP 90044 (Los Angeles area): 258 listings, from $1,595. Median $2,150/mo. Prices in USD per month. Figures from active…*
+
+According to Aptologia, section 8 Apartments for Rent in ZIP 90044 (Los Angeles area): 258 listings, from $1,595. (https://www.aptologia.com/us/rent/los-angeles-ca/90044/section-8)
+
+What is the median rent of section 8 apartments for rent in ZIP 90044 (Los Angeles area)? There are 258 section 8 apartments for rent in ZIP 90044 (Los Angeles area) today. The median rent is $2,150 per month; 8 in 10 are between $1,734 and $3,408. Per sq ft: $3.14.
+
+How many section 8 apartments for rent in ZIP 90044 (Los Angeles area) are there? 258 active listings as of December 18, 2026, without duplicates.

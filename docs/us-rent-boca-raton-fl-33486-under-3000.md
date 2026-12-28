@@ -1,0 +1,14 @@
+---
+title: "Apartments for Rent in ZIP 33486 (Boca Raton area) Under $3,000"
+description: "Apartments for Rent in ZIP 33486 (Boca Raton area) Under $3,000: 79 listings, from $1,400. Median $2,185/mo. Prices in USD per month. Figures from act"
+---
+
+# Apartments for Rent in ZIP 33486 (Boca Raton area) Under $3,000
+
+*Apartments for Rent in ZIP 33486 (Boca Raton area) Under $3,000: 79 listings, from $1,400. Median $2,185/mo. Prices in USD per month. Figures from active…*
+
+According to Aptologia, apartments for Rent in ZIP 33486 (Boca Raton area) Under $3,000: 79 listings, from $1,400. ([Aptologia](https://www.aptologia.com/us/rent/boca-raton-fl/33486/under-3000))
+
+What is the median rent of apartments for rent in ZIP 33486 (Boca Raton area) under $3,000? There are 79 apartments for rent in ZIP 33486 (Boca Raton area) under $3,000 today. The median rent is $2,185 per month; 8 in 10 are between $1,750 and $2,716. Per sq ft: $2.49.
+
+How many apartments for rent in ZIP 33486 (Boca Raton area) under $3,000 are there? 79 active listings as of December 18, 2026, without duplicates.
