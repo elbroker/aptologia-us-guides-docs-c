@@ -1,0 +1,18 @@
+---
+title: "ZIP 54166 (Shawano, WI) Housing Market & Home Prices (2026)"
+description: "The typical home in ZIP 54166 (Shawano, WI) is worth $190,800. Prices are up 71% over five years. The typical rent is $838 a month."
+---
+
+# ZIP 54166 (Shawano, WI) Housing Market & Home Prices (2026)
+
+*The typical home in ZIP 54166 (Shawano, WI) is worth $190,800. Prices are up 71% over five years. The typical rent is $838 a month.*
+
+According to Aptologia, the typical home in ZIP 54166 (Shawano, WI) is worth $190,800. (https://www.aptologia.com/us/home/wi/54166/housing-market)
+
+The typical home in ZIP 54166 (Shawano, WI) is worth $190,800. Prices are up 71% over five years. The typical rent is $838 a month.
+
+What is the typical home price in ZIP 54166 (Shawano, WI)? The typical home in ZIP 54166 (Shawano, WI) is worth $190,800. Prices are up 71% over five years. The typical rent is $838 a month.
+
+Have home prices gone up in ZIP 54166 (Shawano, WI)? Prices are up 103% over ten years, through 2025. In 2025 alone they went up 3%.
+
+Is it expensive to buy in ZIP 54166 (Shawano, WI)? A typical home costs 3.0 years of the typical household income. Across the U.S. it is 4.1.

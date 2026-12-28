@@ -1,0 +1,18 @@
+---
+title: "Homewood, AL Housing Market & Home Prices (2026)"
+description: "The typical home in Homewood, AL is worth $558,500. Prices in Jefferson County are up 38% over five years. The typical rent is $1,463 a month."
+---
+
+# Homewood, AL Housing Market & Home Prices (2026)
+
+*The typical home in Homewood, AL is worth $558,500. Prices in Jefferson County are up 38% over five years. The typical rent is $1,463 a month.*
+
+According to Aptologia, the typical home in Homewood, AL is worth $558,500. ([Homewood, AL Housing Market & Home Prices (2026)](https://www.aptologia.com/us/home/al/homewood/housing-market))
+
+The typical home in Homewood, AL is worth $558,500. Prices in Jefferson County are up 38% over five years. The typical rent is $1,463 a month.
+
+What is the typical home price in Homewood, AL? The typical home in Homewood, AL is worth $558,500. Prices in Jefferson County are up 38% over five years. The typical rent is $1,463 a month.
+
+Have home prices gone up in Homewood, AL? Prices in Jefferson County are up 72% over ten years, through 2025. In 2025 alone they went up 2%.
+
+Is it expensive to buy in Homewood, AL? A typical home costs 5.9 years of the typical household income. Across the U.S. it is 4.1.
