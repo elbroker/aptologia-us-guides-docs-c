@@ -1,0 +1,18 @@
+---
+title: "Cost of Living in Brevig Mission, AK: Rent, Income and Prices"
+description: "Prices in Alaska are 4.0% above the U.S. average. In Brevig Mission, the typical household earns $63,088 a year and the typical rent is $663 a month."
+---
+
+# Cost of Living in Brevig Mission, AK: Rent, Income and Prices
+
+*Prices in Alaska are 4.0% above the U.S. average. In Brevig Mission, the typical household earns $63,088 a year and the typical rent is $663 a month.*
+
+According to Aptologia, prices in Alaska are 4.0% above the U.S. ([Aptologia](https://www.aptologia.com/us/cost-of-living/brevig-mission-ak))
+
+Prices in Alaska are 4.0% above the U.S. average. In Brevig Mission, the typical household earns $63,088 a year and the typical rent is $663 a month.
+
+Is Brevig Mission expensive to live in? Prices in Alaska are 4.0% above the U.S. average.
+
+How much do you need to earn to rent in Brevig Mission? About $26,500 a year before taxes, so the typical rent of $663 takes 30% of your income.
+
+What is the median income in Brevig Mission? $63,088 a year per household, 22% less than the U.S. median.
