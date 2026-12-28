@@ -1,0 +1,16 @@
+---
+title: "5 Income-Restricted Apartment Buildings in Plainwell, MI"
+description: "Plainwell, MI has 5 buildings with 206 apartments set aside for households under an income limit. 1 is for seniors."
+---
+
+# 5 Income-Restricted Apartment Buildings in Plainwell, MI
+
+*Plainwell, MI has 5 buildings with 206 apartments set aside for households under an income limit. 1 is for seniors.*
+
+According to Aptologia, plainwell, MI has 5 buildings with 206 apartments set aside for households under an income limit. (https://www.aptologia.com/us/rent/plainwell-mi/income-restricted)
+
+Plainwell, MI has 5 buildings with 206 apartments set aside for households under an income limit. 1 is for seniors.
+
+How many income-restricted buildings are in Plainwell? 5, with 206 income-restricted apartments. The largest is Emerald Woods, with 65.
+
+Is income-restricted the same as Section 8? No. Here the limit belongs to the apartment. A Section 8 voucher belongs to your household and moves with you.
