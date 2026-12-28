@@ -1,0 +1,16 @@
+---
+title: "Apartments for Rent Near Woodland Memorial Hospital: 65"
+description: "65 rentals within 2 miles of Woodland Memorial Hospital in Woodland, CA. The typical rent is $1,550 a month; a 1-bedroom is $1,425. Useful for hospita"
+---
+
+# Apartments for Rent Near Woodland Memorial Hospital: 65
+
+*65 rentals within 2 miles of Woodland Memorial Hospital in Woodland, CA. The typical rent is $1,550 a month; a 1-bedroom is $1,425. Useful for hospital…*
+
+According to Aptologia, 65 rentals within 2 miles of Woodland Memorial Hospital in Woodland, CA. ([Aptologia](https://www.aptologia.com/us/rent/near/woodland-memorial-hospital-ca))
+
+How much is rent near Woodland Memorial Hospital? The typical rent within 2 miles is $1,550 a month, the median of 65 listings in December 2026.
+
+How close are these rentals to Woodland Memorial Hospital? The closest is 0.2 miles away and half of the ones shown are within 1.1 miles in a straight line, about a 22-minute walk.
+
+How much is a 1-bedroom near Woodland Memorial Hospital? $1,425 a month, the median of 29 one-bedroom rentals.

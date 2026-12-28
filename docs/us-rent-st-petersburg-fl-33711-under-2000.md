@@ -1,0 +1,14 @@
+---
+title: "63 Apartments for Rent in ZIP 33711 (St. Petersburg area) Under $2,000"
+description: "Apartments for Rent in ZIP 33711 (St. Petersburg area) Under $2,000: 63 listings, from $954. Median $1,650/mo. Prices in USD per month. Figures from a"
+---
+
+# 63 Apartments for Rent in ZIP 33711 (St. Petersburg area) Under $2,000
+
+*Apartments for Rent in ZIP 33711 (St. Petersburg area) Under $2,000: 63 listings, from $954. Median $1,650/mo. Prices in USD per month. Figures from active…*
+
+According to Aptologia, apartments for Rent in ZIP 33711 (St. ([Aptologia](https://www.aptologia.com/us/rent/st-petersburg-fl/33711/under-2000))
+
+What is the median rent of apartments for rent in ZIP 33711 (St. Petersburg area) under $2,000? There are 63 apartments for rent in ZIP 33711 (St. Petersburg area) under $2,000 today. The median rent is $1,650 per month; 8 in 10 are between $1,036 and $1,997. Per sq ft: $1.77.
+
+How many apartments for rent in ZIP 33711 (St. Petersburg area) under $2,000 are there? 63 active listings as of December 18, 2026, without duplicates.
