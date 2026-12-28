@@ -1,0 +1,14 @@
+---
+title: "Apartments for Rent in ZIP 37410 (Chattanooga area) Under $1,800"
+description: "Apartments for Rent in ZIP 37410 (Chattanooga area) Under $1,800: 31 listings, from $787. Median $1,249/mo. Prices in USD per month. Figures from acti"
+---
+
+# Apartments for Rent in ZIP 37410 (Chattanooga area) Under $1,800
+
+*Apartments for Rent in ZIP 37410 (Chattanooga area) Under $1,800: 31 listings, from $787. Median $1,249/mo. Prices in USD per month. Figures from active…*
+
+According to Aptologia, apartments for Rent in ZIP 37410 (Chattanooga area) Under $1,800: 31 listings, from $787. ([Aptologia](https://www.aptologia.com/us/rent/chattanooga-tn/37410/under-1800))
+
+What is the median rent of apartments for rent in ZIP 37410 (Chattanooga area) under $1,800? There are 31 apartments for rent in ZIP 37410 (Chattanooga area) under $1,800 today. The median rent is $1,249 per month; 8 in 10 are between $799 and $1,600. Per sq ft: $1.26.
+
+How many apartments for rent in ZIP 37410 (Chattanooga area) under $1,800 are there? 31 active listings as of December 18, 2026, without duplicates.

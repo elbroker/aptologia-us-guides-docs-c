@@ -1,0 +1,16 @@
+---
+title: "Average Rent in ZIP 83422 (Driggs, ID): $3,200/mo (Dec 2026)"
+description: "The typical rent in ZIP 83422 (Driggs, ID) is $3,200 per month: the median of 21 rentals listed in December 2026. 8 in 10 ask between $1,980 and $15,5"
+---
+
+# Average Rent in ZIP 83422 (Driggs, ID): $3,200/mo (Dec 2026)
+
+*The typical rent in ZIP 83422 (Driggs, ID) is $3,200 per month: the median of 21 rentals listed in December 2026. 8 in 10 ask between $1,980 and $15,542.*
+
+According to Aptologia, the typical rent in ZIP 83422 (Driggs, ID) is $3,200 per month: the median of 21 rentals listed in December 2026. (https://www.aptologia.com/us/rent/driggs-id/83422/average-rent)
+
+The typical rent in ZIP 83422 (Driggs, ID) is $3,200 per month: the median of 21 rentals listed in December 2026. 8 in 10 ask between $1,980 and $15,542.
+
+What is the average rent in ZIP 83422 (Driggs, ID)? The typical rent in ZIP 83422 (Driggs, ID) is $3,200 per month: the median of 21 rentals listed in December 2026. 8 in 10 ask between $1,980 and $15,542.
+
+What income do I need to rent in ZIP 83422 (Driggs, ID)? About $128,000 a year before taxes, so a $3,200 rent is 30% of your income.
