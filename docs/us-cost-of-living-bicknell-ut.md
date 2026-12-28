@@ -1,0 +1,18 @@
+---
+title: "Cost of Living in Bicknell, UT: Rent, Income and Prices"
+description: "Prices in Utah are 1.7% above the U.S. average. In Bicknell, the typical household earns $76,932 a year and the typical rent is $886 a month."
+---
+
+# Cost of Living in Bicknell, UT: Rent, Income and Prices
+
+*Prices in Utah are 1.7% above the U.S. average. In Bicknell, the typical household earns $76,932 a year and the typical rent is $886 a month.*
+
+According to Aptologia, prices in Utah are 1.7% above the U.S. (https://www.aptologia.com/us/cost-of-living/bicknell-ut)
+
+Prices in Utah are 1.7% above the U.S. average. In Bicknell, the typical household earns $76,932 a year and the typical rent is $886 a month.
+
+Is Bicknell expensive to live in? Prices in Utah are 1.7% above the U.S. average.
+
+How much do you need to earn to rent in Bicknell? About $35,400 a year before taxes, so the typical rent of $886 takes 30% of your income.
+
+What is the median income in Bicknell? $76,932 a year per household, 5% less than the U.S. median.

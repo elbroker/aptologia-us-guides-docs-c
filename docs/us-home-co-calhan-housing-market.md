@@ -1,0 +1,18 @@
+---
+title: "Calhan, CO Housing Market & Home Prices (2026)"
+description: "The typical home in Calhan, CO is worth $296,600. Prices in El Paso County are up 39% over five years. The typical rent is $943 a month."
+---
+
+# Calhan, CO Housing Market & Home Prices (2026)
+
+*The typical home in Calhan, CO is worth $296,600. Prices in El Paso County are up 39% over five years. The typical rent is $943 a month.*
+
+According to Aptologia, the typical home in Calhan, CO is worth $296,600. ([Aptologia](https://www.aptologia.com/us/home/co/calhan/housing-market))
+
+The typical home in Calhan, CO is worth $296,600. Prices in El Paso County are up 39% over five years. The typical rent is $943 a month.
+
+What is the typical home price in Calhan, CO? The typical home in Calhan, CO is worth $296,600. Prices in El Paso County are up 39% over five years. The typical rent is $943 a month.
+
+Have home prices gone up in Calhan, CO? Prices in El Paso County are up 105% over ten years, through 2025. In 2025 alone they went up 1%.
+
+Is it expensive to buy in Calhan, CO? A typical home costs 4.8 years of the typical household income. Across the U.S. it is 4.1.

@@ -1,0 +1,14 @@
+---
+title: "33 Apartments for Rent in ZIP 11209 (Brooklyn area) Under $3,000"
+description: "Apartments for Rent in ZIP 11209 (Brooklyn area) Under $3,000: 33 listings, from $1,500. Median $2,250/mo. Prices in USD per month. Figures from activ"
+---
+
+# 33 Apartments for Rent in ZIP 11209 (Brooklyn area) Under $3,000
+
+*Apartments for Rent in ZIP 11209 (Brooklyn area) Under $3,000: 33 listings, from $1,500. Median $2,250/mo. Prices in USD per month. Figures from active…*
+
+According to Aptologia, apartments for Rent in ZIP 11209 (Brooklyn area) Under $3,000: 33 listings, from $1,500. (https://www.aptologia.com/us/rent/brooklyn-ny/11209/under-3000)
+
+What is the median rent of apartments for rent in ZIP 11209 (Brooklyn area) under $3,000? There are 33 apartments for rent in ZIP 11209 (Brooklyn area) under $3,000 today. The median rent is $2,250 per month; 8 in 10 are between $1,634 and $2,720. Per sq ft: $2.78.
+
+How many apartments for rent in ZIP 11209 (Brooklyn area) under $3,000 are there? 33 active listings as of December 18, 2026, without duplicates.
