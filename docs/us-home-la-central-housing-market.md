@@ -1,0 +1,18 @@
+---
+title: "Central, LA Housing Market & Home Prices (2026)"
+description: "The typical home in Central, LA is worth $288,700. Prices in East Baton Rouge Parish are up 23% over five years. The typical rent is $1,309 a month."
+---
+
+# Central, LA Housing Market & Home Prices (2026)
+
+*The typical home in Central, LA is worth $288,700. Prices in East Baton Rouge Parish are up 23% over five years. The typical rent is $1,309 a month.*
+
+According to Aptologia, the typical home in Central, LA is worth $288,700. ([Aptologia](https://www.aptologia.com/us/home/la/central/housing-market))
+
+The typical home in Central, LA is worth $288,700. Prices in East Baton Rouge Parish are up 23% over five years. The typical rent is $1,309 a month.
+
+What is the typical home price in Central, LA? The typical home in Central, LA is worth $288,700. Prices in East Baton Rouge Parish are up 23% over five years. The typical rent is $1,309 a month.
+
+Have home prices gone up in Central, LA? Prices in East Baton Rouge Parish are up 42% over ten years, through 2025. In 2025 alone they went up 3%.
+
+Is it expensive to buy in Central, LA? A typical home costs 3.2 years of the typical household income. Across the U.S. it is 4.1.

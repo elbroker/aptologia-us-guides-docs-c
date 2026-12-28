@@ -1,0 +1,18 @@
+---
+title: "North Las Vegas, NV Housing Market & Home Prices (2026)"
+description: "The typical home in North Las Vegas, NV is worth $404,400. Prices in Clark County are up 53% over five years. The typical rent is $1,705 a month."
+---
+
+# North Las Vegas, NV Housing Market & Home Prices (2026)
+
+*The typical home in North Las Vegas, NV is worth $404,400. Prices in Clark County are up 53% over five years. The typical rent is $1,705 a month.*
+
+According to Aptologia, the typical home in North Las Vegas, NV is worth $404,400. (https://www.aptologia.com/us/home/nv/north-las-vegas/housing-market)
+
+The typical home in North Las Vegas, NV is worth $404,400. Prices in Clark County are up 53% over five years. The typical rent is $1,705 a month.
+
+What is the typical home price in North Las Vegas, NV? The typical home in North Las Vegas, NV is worth $404,400. Prices in Clark County are up 53% over five years. The typical rent is $1,705 a month.
+
+Have home prices gone up in North Las Vegas, NV? Prices in Clark County are up 131% over ten years, through 2025. In 2025 alone they went up 2%.
+
+Is it expensive to buy in North Las Vegas, NV? A typical home costs 5.1 years of the typical household income. Across the U.S. it is 4.1.
